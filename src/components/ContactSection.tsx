@@ -245,10 +245,19 @@ export function ContactSection() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                       Phone Numbers
                     </p>
-                    <div className="mt-1 space-y-0.5 font-semibold text-[#0b1f3a]">
-                      {BUSINESS.phones.map((num) => (
-                        <p key={num}>{num}</p>
-                      ))}
+                    <div className="mt-1 space-y-1.5">
+                      <p className="flex flex-wrap items-center gap-2 font-semibold text-[#0b1f3a]">
+                        <span>{BUSINESS.primaryPhone}</span>
+                        <span className="rounded-full bg-[#eaf5ef] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#157347]">
+                          Primary &bull; WhatsApp
+                        </span>
+                      </p>
+                      <p className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600">
+                        <span>{BUSINESS.optionalPhone}</span>
+                        <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-slate-500">
+                          Alternate / Optional
+                        </span>
+                      </p>
                     </div>
                   </div>
                 </div>

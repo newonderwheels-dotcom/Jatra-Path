@@ -3,6 +3,8 @@ export const BUSINESS = {
   subtitle: "Tourism",
   bengaliName: "যাত্রা পথ",
   email: "jatrapath2006@gmail.com",
+  primaryPhone: "+91 9831989251",
+  optionalPhone: "+91 9836049251",
   phones: ["+91 9831989251", "+91 9836049251"],
   whatsappNumber: "919831989251",
   defaultWhatsAppMessage:

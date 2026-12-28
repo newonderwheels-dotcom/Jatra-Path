@@ -193,8 +193,12 @@ export function Navbar() {
               variant="primary"
               className="w-full"
             />
-            <p className="mt-3 text-center text-xs text-slate-500">
-              {BUSINESS.phones[0]} • {BUSINESS.phones[1]}
+            <p className="mt-3 text-center text-xs font-semibold text-[#0b1f3a]">
+              {BUSINESS.primaryPhone}{" "}
+              <span className="font-normal text-[#157347]">(WhatsApp)</span>
+            </p>
+            <p className="mt-0.5 text-center text-[11px] text-slate-500">
+              Alt (Optional): {BUSINESS.optionalPhone}
             </p>
           </div>
         </div>

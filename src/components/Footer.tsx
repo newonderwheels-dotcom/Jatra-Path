@@ -109,10 +109,17 @@ export function Footer() {
             <div className="mt-4 space-y-4 text-sm text-slate-400">
               <div className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
-                <div className="space-y-0.5 text-slate-200">
-                  {BUSINESS.phones.map((num) => (
-                    <p key={num}>{num}</p>
-                  ))}
+                <div className="space-y-1">
+                  <p className="font-semibold text-slate-100">
+                    {BUSINESS.primaryPhone}{" "}
+                    <span className="text-[11px] font-normal text-emerald-300">
+                      (Primary / WhatsApp)
+                    </span>
+                  </p>
+                  <p className="text-xs text-slate-400">
+                    {BUSINESS.optionalPhone}{" "}
+                    <span className="text-[11px] text-slate-500">(Optional)</span>
+                  </p>
                 </div>
               </div>
 
