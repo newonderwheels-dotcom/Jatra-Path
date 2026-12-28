@@ -1,6 +1,6 @@
 export const BUSINESS = {
   name: "Jatra Path",
-  subtitle: "Unit of Soumojit Tour & Travel",
+  subtitle: "Tourism",
   bengaliName: "যাত্রা পথ",
   email: "jatrapath2006@gmail.com",
   phones: ["+91 9831989251", "+91 9836049251"],

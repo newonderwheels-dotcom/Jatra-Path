@@ -63,7 +63,7 @@ export function AboutSection() {
 
             <p className="mt-5 text-base leading-relaxed text-slate-600 sm:text-[1.0625rem]">
               <strong className="font-semibold text-[#0b1f3a]">
-                {BUSINESS.name} ({BUSINESS.subtitle})
+                {BUSINESS.name} {BUSINESS.subtitle}
               </strong>{" "}
               is a Howrah, West Bengal-based travel and tourism agency dedicated
               to seamless, memorable journeys across India and international

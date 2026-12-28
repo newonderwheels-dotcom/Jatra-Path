@@ -76,7 +76,7 @@ export function HeroSection() {
           </span>
           <span className="h-1 w-1 rounded-full bg-emerald-300" aria-hidden="true" />
           <span className="text-xs font-medium uppercase tracking-[0.18em] text-white/95">
-            {BUSINESS.subtitle}
+            {BUSINESS.name} {BUSINESS.subtitle}
           </span>
         </motion.div>
 

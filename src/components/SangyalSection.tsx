@@ -25,7 +25,7 @@ const VERIFIED_HIGHLIGHTS = [
   {
     icon: Home,
     title: "Own Jatra Path Property",
-    text: "Directly represented and coordinated by Jatra Path (Unit of Soumojit Tour & Travel) for personal care.",
+    text: "Directly represented and coordinated by Jatra Path Tourism for personal care.",
   },
   {
     icon: Compass,

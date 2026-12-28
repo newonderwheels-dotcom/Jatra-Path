@@ -65,7 +65,7 @@ export function Navbar() {
             <div className="overflow-hidden rounded-xl bg-white p-1 shadow-sm ring-1 ring-slate-200/70">
               <img
                 src={BUSINESS.logoPath}
-                alt="Jatra Path – Unit of Soumojit Tour & Travel official logo"
+                alt="Jatra Path Tourism official logo"
                 width={148}
                 height={96}
                 className="h-10 w-auto object-contain sm:h-11"

@@ -26,7 +26,7 @@ export function Footer() {
               <div className="overflow-hidden rounded-xl bg-white p-1.5 shadow-sm">
                 <img
                   src={BUSINESS.logoPath}
-                  alt="Jatra Path – Unit of Soumojit Tour & Travel"
+                  alt="Jatra Path Tourism"
                   width={136}
                   height={88}
                   loading="lazy"
@@ -155,7 +155,7 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {BUSINESS.name} ({BUSINESS.subtitle}).
+            © {new Date().getFullYear()} {BUSINESS.name} {BUSINESS.subtitle}.
             All rights reserved.
           </p>
           <p className="font-bengali text-sm text-amber-300/80">

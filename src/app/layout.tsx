@@ -22,12 +22,12 @@ const notoBengali = Noto_Serif_Bengali({
 });
 
 export const metadata: Metadata = {
-  title: "Jatra Path | Unit of Soumojit Tour & Travel — Domestic & International Tours",
+  title: "Jatra Path Tourism — Domestic & International Tours",
   description:
-    "Discover the World with Jatra Path (Unit of Soumojit Tour & Travel), Santragachi, Howrah, West Bengal. Customized tours, Sangyal Home Stay in Dirang (Arunachal Pradesh), hotel booking, car rentals, flights, trains, and cruise bookings.",
+    "Discover the World with Jatra Path Tourism, Santragachi, Howrah, West Bengal. Customized tours, Sangyal Home Stay in Dirang (Arunachal Pradesh), hotel booking, car rentals, flights, trains, and cruise bookings.",
   keywords: [
     "Jatra Path",
-    "Soumojit Tour & Travel",
+    "Jatra Path Tourism",
     "Howrah travel agency",
     "Santragachi tour operator",
     "Sangyal Home Stay Dirang",
@@ -37,12 +37,12 @@ export const metadata: Metadata = {
     "flight train cruise booking",
   ],
   openGraph: {
-    title: "Jatra Path | Unit of Soumojit Tour & Travel",
+    title: "Jatra Path Tourism",
     description:
       "Your Journey, Our Passion. Customized domestic & international tours, car rentals, hotel bookings, flights, trains, cruises, and Sangyal Home Stay in Dirang, Arunachal Pradesh.",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/images/hero-himalayas.jpg", width: 1280, height: 720, alt: "Jatra Path Travel" }],
+    images: [{ url: "/images/hero-himalayas.jpg", width: 1280, height: 720, alt: "Jatra Path Tourism" }],
   },
 };
 
@@ -54,7 +54,7 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
-    name: `${BUSINESS.name} – ${BUSINESS.subtitle}`,
+    name: `${BUSINESS.name} ${BUSINESS.subtitle}`,
     email: BUSINESS.email,
     telephone: BUSINESS.phones[0],
     address: {
